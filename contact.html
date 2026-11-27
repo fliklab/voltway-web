@@ -54,65 +54,68 @@
     <div class="wrap contact-grid">
       <div>
         <h2>실시간 견적·예약 신청</h2>
-        <form id="reserve-form" class="contact-form" action="#" method="post">
+        <form id="reserve-form" class="contact-form" action="https://docs.google.com/forms/d/e/1FAIpQLSe4zw6PccqRlWGjKlZkJ3tklPzADSKuxDfwLTHGZ0WXjVth1w/formResponse" method="post" target="_blank" rel="noopener">
           <div class="field-row">
             <div class="field">
               <label for="plan-type">이용 방식</label>
-              <select id="plan-type" name="plan-type" required>
+              <select id="plan-type" name="entry.271762444" required>
                 <option value="">선택해주세요</option>
-                <option value="subscription">구독형</option>
-                <option value="short-term">단기 렌트</option>
+                <option value="구독형">구독형</option>
+                <option value="단기 렌트">단기 렌트</option>
               </select>
             </div>
             <div class="field">
               <label for="car-type">희망 차종</label>
-              <select id="car-type" name="car-type" required>
+              <select id="car-type" name="entry.1533210660" required>
                 <option value="">선택해주세요</option>
-                <option value="compact">컴팩트</option>
-                <option value="sedan">세단</option>
-                <option value="suv">SUV</option>
-                <option value="consult">상담 후 결정</option>
+                <option value="컴팩트">컴팩트</option>
+                <option value="세단">세단</option>
+                <option value="SUV">SUV</option>
+                <option value="상담 후 결정">상담 후 결정</option>
               </select>
             </div>
           </div>
           <div class="field-row">
             <div class="field">
               <label for="start-date">희망 시작일</label>
-              <input type="date" id="start-date" name="start-date" required>
+              <input type="date" id="start-date" required>
+              <input type="hidden" name="entry.439443397_year">
+              <input type="hidden" name="entry.439443397_month">
+              <input type="hidden" name="entry.439443397_day">
             </div>
             <div class="field">
               <label for="duration">희망 기간</label>
-              <select id="duration" name="duration" required>
+              <select id="duration" name="entry.1423996618" required>
                 <option value="">선택해주세요</option>
-                <option value="weekend">1~2일(주말)</option>
-                <option value="week">1주</option>
-                <option value="month">1개월 이상(구독형)</option>
+                <option value="1~2일(주말)">1~2일(주말)</option>
+                <option value="1주">1주</option>
+                <option value="1개월 이상(구독형)">1개월 이상(구독형)</option>
               </select>
             </div>
           </div>
           <div class="field-row">
             <div class="field">
               <label for="name">이름</label>
-              <input type="text" id="name" name="name" autocomplete="name" required>
+              <input type="text" id="name" name="entry.905012214" autocomplete="name" required>
             </div>
             <div class="field">
               <label for="phone">연락처</label>
-              <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+              <input type="tel" id="phone" name="entry.1492743055" autocomplete="tel" required>
             </div>
           </div>
           <div class="field">
             <label for="email">이메일</label>
-            <input type="email" id="email" name="email" autocomplete="email">
+            <input type="email" id="email" name="entry.1662764607" autocomplete="email" required>
           </div>
           <div class="field">
             <label for="message">문의 내용</label>
-            <textarea id="message" name="message" placeholder="궁금한 점이나 요청사항을 적어주세요."></textarea>
+            <textarea id="message" name="entry.693325838" placeholder="궁금한 점이나 요청사항을 적어주세요."></textarea>
           </div>
           <button class="btn btn-primary" type="submit">견적 요청하기</button>
-          <p class="submit-note form-status" role="status" tabindex="-1" hidden>신청 내용이 임시로 확인되었습니다. 이 폼은 아직 실제 접수 시스템에 연결되어 있지 않아 접수 내용이 저장되지는 않습니다. 빠른 상담이 필요하면 카카오톡 채널을 이용해 주세요.</p>
+          <p class="submit-note form-status" role="status" tabindex="-1" hidden>신청 내용이 접수되었습니다. 새 탭에서 접수 완료 화면이 열립니다. 빠른 상담이 필요하면 카카오톡 채널을 이용해 주세요.</p>
         </form>
         <div class="note">
-          <strong>폼 연동 안내.</strong> 이 폼은 현재 어디로도 전송되지 않는 상태입니다. 실제 신청을 접수할 수신 이메일, 접수 API 또는 CRM/시트 주소를 알려주시면 해당 대상으로 연결하겠습니다. (확인 필요)
+          <strong>폼 연동 안내.</strong> 이 폼은 Google Forms로 접수됩니다. 담당자 알림과 응답 확인은 연결된 구글 스프레드시트에서 가능합니다. (확인 필요: 담당자 알림 수신 이메일)
         </div>
       </div>
 

@@ -24,11 +24,18 @@ if (!reduceMotion && "IntersectionObserver" in window) {
   document.querySelectorAll(".fade-in").forEach((el) => el.classList.add("is-visible"));
 }
 
-// Contact form has no backend yet — prevent a dead submit and explain next steps.
+// Contact form submits to Google Forms. Split the native date input into the
+// separate year/month/day fields Google Forms expects, then let the submit proceed.
 const reserveForm = document.querySelector("#reserve-form");
 if (reserveForm) {
-  reserveForm.addEventListener("submit", (event) => {
-    event.preventDefault();
+  const startDate = reserveForm.querySelector("#start-date");
+  reserveForm.addEventListener("submit", () => {
+    if (startDate && startDate.value) {
+      const [year, month, day] = startDate.value.split("-");
+      reserveForm.querySelector('[name="entry.439443397_year"]').value = year;
+      reserveForm.querySelector('[name="entry.439443397_month"]').value = String(Number(month));
+      reserveForm.querySelector('[name="entry.439443397_day"]').value = String(Number(day));
+    }
     const status = reserveForm.querySelector(".form-status");
     if (status) {
       status.hidden = false;
